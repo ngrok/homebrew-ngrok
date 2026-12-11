@@ -1,12 +1,12 @@
 cask "ngrok" do
-  version "3.39.13"
+  version "3.39.14"
 
   if Hardware::CPU.intel?
-    url "https://bin.ngrok.com/a/9bmfVHa69NJ/ngrok-v3-3.39.13-darwin-amd64.zip"
-    sha256 "b0ec8786315fd41e4da490aa88cf7868f554ef7ea2873b435ce971d02961c1a9"
+    url "https://bin.ngrok.com/a/2HcQJ6GUpFJ/ngrok-v3-3.39.14-darwin-amd64.zip"
+    sha256 "88ab7b4ca119c6a80cb691623b9b3c636906bf48a9096bf5d9c1ab34c083af45"
   else
-    url "https://bin.ngrok.com/a/msmi2kd3cjc/ngrok-v3-3.39.13-darwin-arm64.zip"
-    sha256 "514967480546b968e87e9ec47efd513ce5012e11000957f9696a05c73b05b908"
+    url "https://bin.ngrok.com/a/joWxA3PXCEm/ngrok-v3-3.39.14-darwin-arm64.zip"
+    sha256 "cf949625582e40a9b33bf18af396cfdeab1e95b1fc0246dbfe54447e01f97abf"
   end
 
   name "ngrok"
